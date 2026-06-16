@@ -1,0 +1,31 @@
+city,country,date,temp_max,temp_min,precipitation
+Almaty,Kazakhstan,2026-01-15,-3,-11,18
+Almaty,Kazakhstan,2026-02-15,1,-7,22
+Almaty,Kazakhstan,2026-03-15,9,-1,28
+Almaty,Kazakhstan,2026-04-15,16,6,32
+Almaty,Kazakhstan,2026-05-15,23,13,22
+Bishkek,Kyrgyzstan,2026-01-15,-6,-13,12
+Bishkek,Kyrgyzstan,2026-02-15,-3,-9,17
+Bishkek,Kyrgyzstan,2026-03-15,6,-2,22
+Bishkek,Kyrgyzstan,2026-04-15,13,4,27
+Bishkek,Kyrgyzstan,2026-05-15,21,11,18
+Xinjiang,China,2026-01-15,-9,-19,6
+Xinjiang,China,2026-02-15,-5,-15,9
+Xinjiang,China,2026-03-15,4,-6,12
+Xinjiang,China,2026-04-15,16,3,14
+Xinjiang,China,2026-05-15,23,11,17
+Moscow,Russia,2026-01-15,-9,-16,6
+Moscow,Russia,2026-02-15,-7,-13,9
+Moscow,Russia,2026-03-15,1,-6,12
+Moscow,Russia,2026-04-15,11,3,17
+Moscow,Russia,2026-05-15,19,9,22
+New York,USA,2026-01-15,3,-3,12
+New York,USA,2026-02-15,5,-1,14
+New York,USA,2026-03-15,11,3,18
+New York,USA,2026-04-15,19,9,22
+New York,USA,2026-05-15,26,16,27
+Berlin,Germany,2026-01-15,1,-2,6
+Berlin,Germany,2026-02-15,3,0,9
+Berlin,Germany,2026-03-15,9,2,12
+Berlin,Germany,2026-04-15,16,6,17
+Berlin,Germany,2026-05-15,21,11,22
